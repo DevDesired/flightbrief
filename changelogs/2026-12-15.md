@@ -17,7 +17,7 @@ Today’s update adds more control over ACARS alert notifications.
 ## Automatic Updates
 - FlightBrief checks this file at midnight Pacific time and shares it with every server when its contents have changed.
 - If a server is temporarily unavailable, FlightBrief retries there without reposting to servers that already received the update.
-- Daily changelogs are now published to GitHub, with a dated archive copy for each day. The owner-only `/updatebroadcast` syncs the current and dated copies.
+- Daily changelogs are now published to GitHub, with a dated archive copy for each day. The current and dated copies stay in sync.
 
 ## Bot Activity
 - FlightBrief now displays **Watching ACARS, VATSIM, and Aviation Weather** while it is online.
