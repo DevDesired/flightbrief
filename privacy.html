@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | FlightBrief</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b1220; --panel: #111d30; --text: #edf4fc; --muted: #c1cede; --accent: #39c8df; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1.25rem; background: radial-gradient(circle at top right, #173855, var(--bg) 45%); color: var(--text); font: 16px/1.7 system-ui, sans-serif; }
+    main { max-width: 820px; margin: 0 auto; padding: clamp(1.4rem, 5vw, 3rem); background: var(--panel); border: 1px solid #29405b; border-radius: 18px; }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin-top: 2rem; color: var(--accent); font-size: 1.25rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .meta { color: #9fb2c8; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">FlightBrief</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective December 15, 2026 · Operated by DevDesired</p>
+
+  <p>This policy explains what FlightBrief Bot processes when it is used in Discord, why it is used, how long it is kept, and how to request deletion. FlightBrief is an independent project and is not operated by Discord or the aviation data providers it connects to.</p>
+
+  <h2>Information FlightBrief processes</h2>
+  <ul>
+    <li><strong>Discord identifiers and server settings:</strong> Discord user, server, channel, role, and message IDs needed to configure alert channels, assign alert roles, post announcements, and remember where the bot has posted.</li>
+    <li><strong>Alert preferences:</strong> If you set quiet hours, FlightBrief stores your Discord user ID, quiet-hour start and end times, and selected time zone. Alert role membership is managed by Discord.</li>
+    <li><strong>Flight watch details:</strong> If you use <code>/track</code>, FlightBrief stores your Discord user ID, the callsign and aircraft identifiers you selected, your update interval, and the latest aircraft status needed to send updates and detect when tracking should end.</li>
+    <li><strong>ACARS delivery records:</strong> FlightBrief keeps message IDs, Discord post IDs, and publication status so it can avoid duplicates and update an embed if the provider changes its published status. The bot state file does not store the full ACARS message text.</li>
+    <li><strong>Command information:</strong> Airport codes, callsigns, and other values you submit are used to respond to the command and request the relevant information from its provider. Active flight watches retain the flight details described above.</li>
+    <li><strong>Diagnostic logs:</strong> Error logs may include Discord user or server IDs when a command or message delivery fails.</li>
+  </ul>
+
+  <h2>How the information is used</h2>
+  <p>FlightBrief uses this information to provide aviation lookups, route ACARS messages, send opted-in alerts, honor quiet hours, deliver flight-watch DMs, prevent duplicate posts, and troubleshoot failures. It does not sell personal information or use it for advertising.</p>
+
+  <h2>Third-party services</h2>
+  <p>FlightBrief uses Discord to operate the bot. Depending on the commands and features enabled, it may request data from ACARS Drama, ADSB.lol, AviationWeather.gov, ATIS Relay, VATSIM, or Zippopotam.us. These providers receive the information needed for the specific lookup, such as an airport code or flight callsign, and handle it under their own terms and privacy practices. FlightBrief posts ACARS data into the Discord channels configured by each server.</p>
+
+  <h2>Storage and retention</h2>
+  <p>Configuration and active preferences are stored in the bot operator's state file. Flight-watch records are removed when tracking is stopped or ends automatically. Quiet-hour settings remain until you turn them off or request deletion. Server configuration is kept while needed to operate FlightBrief in that server. Limited duplicate-prevention records are retained for recent messages. Diagnostic logs are retained by the bot operator as needed for troubleshooting.</p>
+
+  <h2>Your choices and deletion requests</h2>
+  <p>Use <code>/quiet-hours-off</code> to remove your quiet-hours schedule. Use the Stop Tracking button in a tracking DM or <code>/untrack</code> to stop a flight watch. For access, correction, or deletion requests for other stored information, contact DevDesired through <a href="https://discord.com/users/202260026218250242">Discord</a>. Include your Discord user ID and the server involved so the request can be located. Server administrators can also remove the bot from a server and contact the operator to request removal of that server's saved configuration.</p>
+
+  <h2>Security</h2>
+  <p>Bot credentials and provider API keys are kept by the operator in the bot's hosting environment and are not intended to be shared with server members. The local state file is used to keep the bot running across restarts. No online service can guarantee perfect security, so do not send passwords, tokens, or API keys to the bot.</p>
+
+  <h2>Changes and contact</h2>
+  <p>This policy may be updated when FlightBrief's features or data practices change. The current version will be posted on this page. Contact <a href="https://discord.com/users/202260026218250242">DevDesired on Discord</a> with privacy questions or requests.</p>
+
+  <p><a href="terms.html">Read the Terms of Service</a></p>
+</main>
+</body>
+</html>
