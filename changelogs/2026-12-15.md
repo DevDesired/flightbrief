@@ -9,6 +9,7 @@ Today’s update adds more control over ACARS alert notifications.
 
 ## Server Setup
 - Custom `/announce` posts can now include an optional image URL shown as a picture inside the embed.
+- Cross-server `/broadcast` announcements can also include an optional image in the embed.
 - Slash-command registration now runs in the background, so Discord rate limits do not hold up the bot's gateway connection.
 - Run `/setup` to refresh the pinned Getting Started guide with the new commands.
 - Added a **Report a Bug** button to the Getting Started panel. It opens a form for the issue, reproduction steps, and an optional Imgur screenshot link, then sends the report privately.
