@@ -34,6 +34,7 @@ Today’s update adds more control over ACARS alert notifications.
 - Invalid-weight notices, final weight checks, and returns to the gate/block route to Crew / Ops.
 - Missing-arrival-fuel requests route to Crew / Ops, including messages asking for fuel through ACARS.
 - Departure timing instructions such as “stand by, do not leave early” route to Crew / Ops.
+- Feed-tagged `badpax` messages and passenger misconduct, including onboard smoking and police requests, now route to Crew / Ops instead of Funny.
 - When a message is tagged as both Ride Reports and Weather, clear ride-condition wording now routes to Ride Reports.
 - Clear playful crew thank-yous, such as `dey da bestest`, can route to Funny even when the feed labels them as Crew / Ops.
 - Recognizes the obvious `STAR departure` on-time-push joke as Funny.
