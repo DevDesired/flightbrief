@@ -1,0 +1,55 @@
+# FlightBrief: Daily Update · December 15, 2026
+
+Today’s update adds more control over ACARS alert notifications.
+
+## Quiet Hours
+- Set a daily quiet-hours window with `/quiet-hours`, using your local time zone.
+- Check or turn off your schedule with `/quiet-hours-status` and `/quiet-hours-off`.
+- ACARS messages still appear in their channels during quiet hours; FlightBrief pauses your personal pings and resumes them when the window ends.
+
+## Server Setup
+- Run `/setup` to refresh the pinned Getting Started guide with the new commands.
+- The old **Air Traffic Data** category is now called **FlightBrief Channels**, with `#changelog` at the top.
+- The signup panel now has a **DM Command Guide** button. This keeps all commands available without exceeding Discord's combined embed-size limit. `/help` remains available in the server.
+- Fixed `/setup` failing when the command and alert guides together exceeded Discord's 6,000-character embed limit.
+- Shortened the alert-role descriptions to make the signup panel easier to scan.
+
+## Automatic Updates
+- FlightBrief checks this file at midnight Pacific time and shares it with every server when its contents have changed.
+- If a server is temporarily unavailable, FlightBrief retries there without reposting to servers that already received the update.
+- When a GitHub token is configured, the current `CHANGELOG.md` is synced to `devdesired/flightbrief`, with a dated copy saved under `changelogs/YYYY-MM-DD.md`. The owner-only `/updatebroadcast` also syncs both files.
+
+## Bot Activity
+- FlightBrief now displays **Watching ACARS, VATSIM, and Aviation Weather** while it is online.
+
+## ACARS Routing
+- Expanded fallback routing for uncategorized messages across Emergency, Funny, Weather, Ride Reports, and Crew / Ops, using clear alert terms and operating phrases.
+- Improved message context checks: emergency lighting and equipment troubleshooting, QRH/caution reports, and dispatch safety decisions route to Crew / Ops. Moderate turbulence shorthand such as `MOD FL290` routes to Ride Reports.
+- Dangerous-goods notices and damaged or leaking cargo reports now route to Crew / Ops.
+- Ballast-fuel allocation and usable-fuel planning messages route to Crew / Ops, even when the feed applies a weather tag.
+- Invalid-weight notices, final weight checks, and returns to the gate/block route to Crew / Ops.
+- Missing-arrival-fuel requests route to Crew / Ops, including messages asking for fuel through ACARS.
+- When a message is tagged as both Ride Reports and Weather, clear ride-condition wording now routes to Ride Reports.
+- Clear playful crew thank-yous, such as `dey da bestest`, can route to Funny even when the feed labels them as Crew / Ops.
+- Recognizes the obvious `STAR departure` on-time-push joke as Funny.
+- Messages with a broad emergency/failure feed tag are checked against their full text before being marked as an emergency. An emergency-light reference alone does not trigger the Emergency route.
+- If the feed adds or changes a message category after FlightBrief first posts it, FlightBrief moves the post to the correct channel, updates the embed, and alerts members opted in to the new category.
+- Top Shelf remains reserved for messages the feed specifically curates. The ACARS Alerts guide now explains the categories and example terms, and inferred categories appear in message embeds.
+- Red coats, violation cards, and violation wording now route to Crew / Ops.
+- Added standalone LOL, haha, and related clear laughter wording to Funny fallback routing.
+- Emergency embeds now use red so they stand out, whether the message is published or unpublished.
+- When the feed combines its emergency-failure and WTF tags, non-emergency wording now routes to Funny instead of being marked as an emergency.
+- If the API later changes a message's `isPublished` value, FlightBrief updates its existing embed and color instead of leaving the original status in place.
+
+### Bug Fix
+- Added recognition for `PANPAN` written as one word and medical distress signs such as an ill or fainting crew member, heartbeat issues, and medical diversions. These now route to Emergency instead of General ACARS.
+
+## Flight Watch
+- Choose an update interval from 15 to 180 minutes with `/track`.
+- Tracking DMs now include a **Stop Tracking This Flight** button. Clicking it stops only your updates for that aircraft. The button works from a DM and stays available in future updates.
+- ADS-B report age now uses Discord's live relative timestamp, which counts up automatically.
+- FlightBrief stops tracking after it sees the aircraft airborne and then receives two consecutive ADS-B reports showing it on the ground.
+- Use `/my-tracks` to review your flights or `/untrack` to stop early.
+
+### Bug Fix
+- Fixed flight watches continuing without a clear ending notice after repeated checks found no matching ADS-B signal. FlightBrief now stops after two consecutive successful checks and explains that missing data does not confirm landing.
