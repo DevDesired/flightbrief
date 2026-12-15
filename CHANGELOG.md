@@ -47,6 +47,7 @@ Today’s update adds more control over ACARS alert notifications.
 
 ### Bug Fix
 - Added recognition for `PANPAN` written as one word and medical distress signs such as an ill or fainting crew member, heartbeat issues, and medical diversions. These now route to Emergency instead of General ACARS.
+- Suppress identical ACARS text repeated from different stations within one hour, so one message does not fill each server's channels with copies.
 
 ## Flight Watch
 - Choose an update interval from 15 to 180 minutes with `/track`.
