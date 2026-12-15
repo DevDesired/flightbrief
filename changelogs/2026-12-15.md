@@ -9,7 +9,7 @@ Today’s update adds more control over ACARS alert notifications.
 
 ## Server Setup
 - Run `/setup` to refresh the pinned Getting Started guide with the new commands.
-- Added a **Report a Bug** button to the Getting Started panel. It opens a form for the issue, reproduction steps, and an optional Imgur screenshot link, then sends the report privately to the FlightBrief team.
+- Added a **Report a Bug** button to the Getting Started panel. It opens a form for the issue, reproduction steps, and an optional Imgur screenshot link, then sends the report privately.
 - The old **Air Traffic Data** category is now called **FlightBrief Channels**, with `#changelog` at the top.
 - The signup panel now has a **DM Command Guide** button. This keeps all commands available without exceeding Discord's combined embed-size limit. `/help` remains available in the server.
 - Fixed `/setup` failing when the command and alert guides together exceeded Discord's 6,000-character embed limit.
