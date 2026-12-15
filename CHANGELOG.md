@@ -46,9 +46,9 @@ Today’s update adds more control over ACARS alert notifications.
 - When the feed combines its emergency-failure and WTF tags, non-emergency wording now routes to Funny instead of being marked as an emergency.
 - If the API later changes a message's `isPublished` value, FlightBrief updates its existing embed and color instead of leaving the original status in place.
 
-### Bug Fix
-- Added recognition for `PANPAN` written as one word and medical distress signs such as an ill or fainting crew member, heartbeat issues, and medical diversions. These now route to Emergency instead of General ACARS.
-- Suppress identical ACARS text repeated from different stations within one hour, so one message does not fill each server's channels with copies.
+> **Bug Fix**
+> Added recognition for `PANPAN` written as one word and medical distress signs such as an ill or fainting crew member, heartbeat issues, and medical diversions. These now route to Emergency instead of General ACARS.
+> Suppress identical ACARS text repeated from different stations within one hour, so one message does not fill each server's channels with copies.
 
 ## Flight Watch
 - Choose an update interval from 15 to 180 minutes with `/track`.
@@ -57,5 +57,5 @@ Today’s update adds more control over ACARS alert notifications.
 - FlightBrief stops tracking after it sees the aircraft airborne and then receives two consecutive ADS-B reports showing it on the ground.
 - Use `/my-tracks` to review your flights or `/untrack` to stop early.
 
-### Bug Fix
-- Fixed flight watches continuing without a clear ending notice after repeated checks found no matching ADS-B signal. FlightBrief now stops after two consecutive successful checks and explains that missing data does not confirm landing.
+> **Bug Fix**
+> Fixed flight watches continuing without a clear ending notice after repeated checks found no matching ADS-B signal. FlightBrief now stops after two consecutive successful checks and explains that missing data does not confirm landing.
