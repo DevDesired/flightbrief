@@ -17,6 +17,8 @@
     nav { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
     a { display: inline-block; padding: .8rem 1rem; color: var(--text); background: #17334d; border: 1px solid #2e5574; border-radius: 10px; text-decoration: none; }
     a:hover { border-color: var(--accent); }
+    a.invite { color: #08111d; background: linear-gradient(135deg, var(--accent), #71e0c0); border-color: transparent; font-weight: 750; }
+    a.invite:hover { filter: brightness(1.08); }
     footer { margin-top: 1.5rem; color: var(--muted); font-size: .9rem; }
   </style>
 </head>
@@ -26,7 +28,8 @@
       <p class="eyebrow">FlightBrief</p>
       <h1>Aviation updates for Discord</h1>
       <p>FlightBrief brings delayed, redacted ACARS messages, aviation weather tools, VATSIM controller listings, and optional ADS-B lookups into Discord servers. Flight data is informational only and must not be used for navigation or flight operations.</p>
-      <nav aria-label="Policies">
+      <nav aria-label="FlightBrief links">
+        <a class="invite" href="https://discord.com/oauth2/authorize?client_id=1582209587300274289">Add FlightBrief to Discord</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
         <a href="https://discord.com/users/202260026218250242">Contact DevDesired</a>
