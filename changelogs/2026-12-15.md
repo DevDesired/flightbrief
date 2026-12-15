@@ -14,6 +14,7 @@ Today’s update adds more control over ACARS alert notifications.
 - The `#changelog` channel now has a pinned embed explaining what updates and announcements appear there.
 - The old **Air Traffic Data** category is now called **FlightBrief Channels**, with `#changelog` at the top.
 - The signup panel now has a **DM Command Guide** button. This keeps all commands available without exceeding Discord's combined embed-size limit. `/help` remains available in the server.
+- Added a clickable link to the FlightBrief website in the Getting Started panel.
 - Fixed `/setup` failing when the command and alert guides together exceeded Discord's 6,000-character embed limit.
 - Shortened the alert-role descriptions to make the signup panel easier to scan.
 
