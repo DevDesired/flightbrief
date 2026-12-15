@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A guide to FlightBrief's aviation, weather, aircraft, and alert commands for Discord members.">
+  <title>Commands | FlightBrief</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b1220; --panel: #111d30; --text: #edf4fc; --muted: #b6c5d8; --accent: #39c8df; --orange: #f28a43; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1.25rem; background: radial-gradient(circle at top right, #173855, var(--bg) 45%); color: var(--text); font: 16px/1.65 system-ui, sans-serif; }
+    main { max-width: 900px; margin: 0 auto; }
+    .card { padding: clamp(1.4rem, 5vw, 3rem); background: color-mix(in srgb, var(--panel) 94%, transparent); border: 1px solid #29405b; border-radius: 18px; box-shadow: 0 24px 80px #0005; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: .3rem 0; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; }
+    h2 { margin: 2rem 0 .7rem; color: var(--accent); font-size: 1.25rem; }
+    p, li { color: var(--muted); }
+    .commands { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: .7rem; padding: 0; list-style: none; }
+    .commands li { padding: .9rem 1rem; background: #0c1727; border: 1px solid #29405b; border-radius: 12px; }
+    code { color: #fff; font: 650 .95rem ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .note { padding: .9rem 1rem; background: #13283b; border-left: 3px solid var(--orange); border-radius: 8px; }
+    nav { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.8rem; }
+    a { display: inline-block; padding: .7rem .9rem; color: var(--text); background: #17334d; border: 1px solid #2e5574; border-radius: 10px; text-decoration: none; }
+    a:hover { border-color: var(--accent); }
+    a.invite { color: #08111d; background: linear-gradient(135deg, var(--accent), #71e0c0); border-color: transparent; font-weight: 750; }
+    footer { margin-top: 1.5rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <p class="eyebrow">FlightBrief</p>
+      <h1>Commands</h1>
+      <p>Use these slash commands in a server with FlightBrief. Type <code>/</code> in Discord to see available options and fill in the requested values.</p>
+
+      <h2>Weather and airport information</h2>
+      <ul class="commands">
+        <li><code>/metar icao</code><br>Get the latest reported weather observation for an airport, such as <code>KSFO</code>.</li>
+        <li><code>/taf icao</code><br>Get the current terminal forecast for an airport.</li>
+        <li><code>/awc-data</code><br>Choose from available AviationWeather.gov products and provide the filters that product supports.</li>
+        <li><code>/atis icao</code><br>Look up airport ATIS when this optional feature is enabled. Availability depends on the bot's configuration and data source.</li>
+        <li><code>/zulu-time</code><br>Show the current time in UTC, also known as Zulu time.</li>
+      </ul>
+
+      <h2>Aircraft and flight watch</h2>
+      <ul class="commands">
+        <li><code>/overhead zipcode [radius_nm]</code><br>See aircraft reported near a US ZIP code or Canadian postal code. Radius is in nautical miles, defaults to 25, and can be set up to 100.</li>
+        <li><code>/arrivals icao</code><br>See aircraft that appear to be inbound to an airport based on live ADS-B positions.</li>
+        <li><code>/departures icao</code><br>See aircraft that appear to be outbound from an airport based on live ADS-B positions.</li>
+        <li><code>/track flight_number [tail_number] [interval_minutes]</code><br>Get private flight updates by DM. Choose an update interval from 15 to 180 minutes. Tracking ends when FlightBrief detects landing or the live signal is no longer found.</li>
+        <li><code>/my-tracks</code><br>Review flights you are currently following.</li>
+        <li><code>/untrack flight_number [tail_number]</code><br>Stop receiving updates for a flight.</li>
+      </ul>
+      <p class="note">Aircraft coverage can be incomplete. Arrival and departure results are estimates from observed positions, not confirmation of scheduled flights or completed movements. Do not use FlightBrief for navigation or real-world flight operations.</p>
+
+      <h2>VATSIM and personal alerts</h2>
+      <ul class="commands">
+        <li><code>/vatsim</code><br>Browse online VATSIM positions by facility type, search for a facility or airport, and page through results.</li>
+        <li><code>/quiet-hours start end timezone</code><br>Pause your personal ACARS alert pings during a daily time window. Use 24-hour times and a time-zone name such as <code>America/Los_Angeles</code>.</li>
+        <li><code>/quiet-hours-status</code><br>Check your quiet-hours schedule.</li>
+        <li><code>/quiet-hours-off</code><br>Turn off your quiet-hours schedule.</li>
+        <li><code>/ascii text</code><br>Turn a short phrase into large ASCII lettering.</li>
+        <li><code>/help</code><br>Open the full command guide inside Discord.</li>
+      </ul>
+      <p>ACARS alerts appear automatically in the channels set up by the server. Use the alert buttons in <strong>FlightBrief Getting Started</strong> to choose which categories you want to follow.</p>
+
+      <nav aria-label="FlightBrief links">
+        <a class="invite" href="https://discord.com/oauth2/authorize?client_id=1582209587300274289">Add FlightBrief to Discord</a>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+      <footer>Operated by DevDesired · © 2026</footer>
+    </article>
+  </main>
+</body>
+</html>
