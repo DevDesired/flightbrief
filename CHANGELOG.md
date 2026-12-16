@@ -12,6 +12,7 @@ Today’s update adds more control over ACARS alert notifications.
 - Cross-server `/broadcast` announcements can also include an optional image in the embed.
 - Slash-command registration now runs in the background, so Discord rate limits do not hold up the bot's gateway connection.
 - Routine holding and diversion updates no longer become Emergency solely because they mention a hold or diversion destination. Clear distress, medical, fire, and failure wording still routes to Emergency.
+- Previously delivered messages can move to their corrected category when they are still in the API's recent results and FlightBrief has their delivery record. The correction does not repeat alert pings.
 - Run `/setup` to refresh the pinned Getting Started guide with the new commands.
 - Added a **Report a Bug** button to the Getting Started panel. It opens a form for the issue, reproduction steps, and an optional Imgur screenshot link, then sends the report privately.
 - Added support for separate one-off announcements across servers alongside changelog updates.
